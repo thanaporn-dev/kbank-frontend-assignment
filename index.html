@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Frontend Assignment</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#secondaryNav">
+    <header>
+      <div class="header-desktop">
+        <div class="top-bar-desktop">
+          <div class="container top-bar-desktop-inner">
+            <div class="top-bar-desktop-content top-bar-desktop-left-content">
+              <a href="./" class="top-bar-desktop-logo-link">
+                <img
+                  src="./assets/images/kbank-logo-light.png"
+                  alt="KBank"
+                  class="top-bar-desktop-logo"
+                />
+              </a>
+              <nav class="nav-list" aria-label="ประเภทลูกค้า">
+                <a href="#" class="nav-list-item">
+                  <img
+                    src="./assets/icons/icon-personal.png"
+                    alt=""
+                    class="nav-list-icon"
+                  />
+                  ลูกค้าบุคคล
+                </a>
+                <a href="#" class="nav-list-item">
+                  <img
+                    src="./assets/icons/icon-business.png"
+                    alt=""
+                    class="nav-list-icon"
+                  />
+                  ลูกค้าธุรกิจ
+                </a>
+                <a href="#" class="nav-list-item">
+                  <img
+                    src="./assets/icons/icon-wealth.png"
+                    alt=""
+                    class="nav-list-icon"
+                  />
+                  ลูกค้า Wealth
+                </a>
+              </nav>
+            </div>
+            <div class="top-bar-desktop-right-content">
+              <img
+                src="./assets/images/kbank-logo-sm.png"
+                alt=""
+                class="top-bar-desktop-logo"
+              />
+              <div class="action-menu">
+                <a href="#" class="action-menu-item"> นักลงทุนสัมพันธ์ </a>
+                <a href="#" class="action-menu-item"> เกี่ยวกับเรา </a>
+              </div>
+              <div class="action-search">
+                <a href="#" class="action-search-item">
+                  <img
+                    src="./assets/icons/icon-search.png"
+                    alt="ค้นหา"
+                    class="action-search-icon"
+                  />
+                </a>
+                <div class="lang">
+                  <a href="#" class="lang-item">
+                    <img
+                      src="./assets/icons/icon-lang-th.png"
+                      alt="เปลี่ยนภาษา"
+                      class="lang-icon"
+                    />
+                  </a>
+                </div>
+              </div>
+              <div class="action-login">
+                <a href="#" class="login-btn">เข้าสู่ระบบ</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="main-menu-bar">
+          <nav class="container main-menu-bar-inner" aria-label="เมนูหลัก">
+            <ul>
+              <li><a href="#">บัญชี</a></li>
+              <li><a href="#">บัตร</a></li>
+              <li><a href="#">สินเชื่อ</a></li>
+              <li><a href="#">ลงทุน</a></li>
+              <li><a href="#">ประกัน</a></li>
+              <li><a href="#">ดิจิทัลแบงก์กิ้ง</a></li>
+              <li><a href="#">โอนเงิน / ชำระเงิน</a></li>
+              <li><a href="#">บริการ</a></li>
+              <li class="main-menu-bar-divider" aria-hidden="true"></li>
+              <li><a href="#">โปรโมชัน</a></li>
+              <li><a href="#">บทความ</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="header-mobile" id="headerMobile">
+        <div class="top-bar-mobile">
+          <div class="top-bar-mobile-inner">
+            <div class="top-bar-mobile-content top-bar-mobile-left-content">
+              <a href="./" class="top-bar-mobile-logo-link">
+                <img
+                  src="./assets/images/kbank-logo-light.png"
+                  alt="KBank"
+                  class="top-bar-mobile-logo top-bar-mobile-logo-light"
+                />
+                <img
+                  src="./assets/images/kbank-logo-dark.png"
+                  alt="KBank"
+                  class="top-bar-mobile-logo top-bar-mobile-logo-dark"
+                />
+              </a>
+            </div>
+            <div class="top-bar-mobile-content top-bar-mobile-right-content">
+              <div class="action-list">
+                <a href="#" class="action-list-item">
+                  <img
+                    src="./assets/icons/icon-search-mobile-light.png"
+                    alt="ค้นหา"
+                    class="action-list-icon action-list-icon-light"
+                  />
+                  <img
+                    src="./assets/icons/icon-search-mobile-dark.png"
+                    alt="ค้นหา"
+                    class="action-list-icon action-list-icon-dark"
+                  />
+                </a>
+                <a href="#" class="action-list-item">
+                  <img
+                    src="./assets/icons/icon-unlock-mobile-light.png"
+                    alt="เข้าสู่ระบบ"
+                    class="action-list-icon action-list-icon-light"
+                  />
+                  <img
+                    src="./assets/icons/icon-unlock-mobile-dark.png"
+                    alt="เข้าสู่ระบบ"
+                    class="action-list-icon action-list-icon-dark"
+                  />
+                </a>
+                <button
+                  type="button"
+                  class="action-list-item"
+                  aria-label="เมนู"
+                >
+                  <img
+                    src="./assets/icons/icon-list-mobile-light.png"
+                    alt=""
+                    class="action-list-icon action-list-icon-light"
+                  />
+                  <img
+                    src="./assets/icons/icon-list-mobile-dark.png"
+                    alt=""
+                    class="action-list-icon action-list-icon-dark"
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="hero" class="hero-section">
+        <img
+          src="./assets/images/hero-banner.png"
+          alt="มือถือแสดงแอป FinBuddy"
+          class="hero-section-image"
+        />
+      </section>
+    </header>
+
+    <main>
+      <nav
+        class="secondary-navbar-wrapper"
+        id="secondaryNav"
+        aria-label="หัวข้อในหน้า"
+      >
+        <div class="secondary-navbar">
+          <div class="container secondary-navbar-inner">
+            <div
+              class="secondary-navbar-content secondary-navbar-left-content"
+            >
+              <ul>
+                <li><a href="#product-highlight" class="active">จุดเด่น</a></li>
+                <li><a href="#main-features">ฟีเจอร์หลัก</a></li>
+                <li><a href="#packages">แนะนำแพ็คเกจ</a></li>
+                <li><a href="#how-to-use">วิธีการใช้งาน</a></li>
+                <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+              </ul>
+            </div>
+            <div
+              class="secondary-navbar-content secondary-navbar-right-content"
+            >
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-bs-toggle="dialog"
+                data-bs-target="#downloadDialog"
+              >
+                ดาวน์โหลด FinBuddy
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <section id="product-highlight" class="product-highlight-section">
+        <div class="container text-center">
+          <h1>FinBuddy</h1>
+          <p class="product-highlight-section-subtitle">
+            Your Friendly Financial Companion
+          </p>
+          <p class="product-highlight-section-description">
+            เพื่อนรู้ใจทางการเงิน
+            ที่เข้าใจชีวิตและช่วยให้คุณบรรลุเป้าหมายทางการเงินแบบไม่ซับซ้อน
+          </p>
+
+          <div class="product-highlight-grid">
+            <div
+              class="product-highlight-card product-highlight-card-green-light"
+            >
+              <p class="product-highlight-card-text">
+                “เพื่อนรู้ใจ” ช่วยจัดการเงิน<br class="d-none md:d-inline" />
+                ไม่ใช่แค่แอปจดรายจ่าย<br class="d-none md:d-inline" />
+                แต่เป็นเพื่อนคู่คิดทางการเงิน
+              </p>
+              <img
+                src="./assets/images/pd-highlight-1.png"
+                alt=""
+                class="product-highlight-card-image"
+              />
+            </div>
+
+            <div class="product-highlight-card product-highlight-card-green">
+              <p class="product-highlight-card-text">
+                ตั้งเป้าหมายได้ชัดเจน พร้อมระบบช่วยให้ไปถึง<br
+                  class="d-none md:d-inline"
+                />
+                เป้าหมายทางการเงิน และให้ FinBuddy คอยช่วยติดตาม
+              </p>
+              <img
+                src="./assets/images/pd-highlight-2.png"
+                alt=""
+                class="product-highlight-card-image"
+              />
+            </div>
+
+            <div
+              class="product-highlight-card product-highlight-card-teal-dark"
+            >
+              <p class="product-highlight-card-text">
+                ติดตามรายรับรายจ่ายอย่างฉลาด ด้วย AI<br
+                  class="d-none md:d-inline"
+                />
+                ง่าย รวดเร็ว และฉลาด ไม่ต้องมานั่งแบ่งหมวดเองทุกครั้ง
+              </p>
+              <img
+                src="./assets/images/pd-highlight-3.png"
+                alt=""
+                class="product-highlight-card-image"
+              />
+            </div>
+
+            <div class="product-highlight-card product-highlight-card-teal">
+              <p class="product-highlight-card-text">
+                สนุกกับการวางแผน ด้วยระบบรางวัล และ การเติบโต<br
+                  class="d-none md:d-inline"
+                />
+                ด้วย Gamification ให้การเงินเป็นเรื่องสนุก
+              </p>
+              <img
+                src="./assets/images/pd-highlight-4.png"
+                alt=""
+                class="product-highlight-card-image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="main-features" class="main-features-section">
+        <div class="container">
+          <div class="text-center">
+            <h2>
+              ให้ FinBuddy<br class="d-inline md:d-none" />
+              ช่วยคุณให้ไปถึงเป้าหมาย
+            </h2>
+            <p class="main-features-section-description">
+              จัดการเงินง่าย ๆ ไปกับเพื่อนที่คุณไว้ใจ<br
+                class="d-inline md:d-none"
+              />
+              ไม่ต้องเก่งการเงิน ก็วางแผนได้ กับ<br
+                class="d-inline md:d-none"
+              />
+              FinBuddy
+            </p>
+          </div>
+
+          <div
+            id="mainFeatureCarousel"
+            class="carousel slide main-feature-carousel"
+          >
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="main-feature-card">
+                  <img
+                    src="./assets/images/main-feature-1.png"
+                    alt=""
+                    class="main-feature-card-image"
+                  />
+                  <div class="main-feature-card-content">
+                    <h3 class="main-feature-card-title">
+                      Smart Expense Tracker
+                    </h3>
+
+                    <p class="main-feature-card-description">
+                      บันทึกรายจ่ายง่ายได้ไม่กี่วินาที
+                      พร้อมจัดหมวดหมู่ให้อัตโนมัติด้วย AI
+                    </p>
+
+                    <span class="main-feature-card-badge">New Feature</span>
+
+                    <a href="#" class="main-feature-card-link"
+                      >อ่านเพิ่มเติม</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="main-feature-card">
+                  <img
+                    src="./assets/images/main-feature-2.png"
+                    alt=""
+                    class="main-feature-card-image"
+                  />
+                  <div class="main-feature-card-content">
+                    <h3 class="main-feature-card-title">Goal-Based Saving</h3>
+
+                    <p class="main-feature-card-description">
+                      สร้างเป้าหมายการเงิน เช่น ท่องเที่ยว แต่งงาน หรือฉุกเฉิน
+                      พร้อมระบบติดตาม
+                    </p>
+
+               
+
+                    <a href="#" class="main-feature-card-link"
+                      >อ่านเพิ่มเติม</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="main-feature-card">
+                  <img
+                    src="./assets/images/main-feature-3.png"
+                    alt=""
+                    class="main-feature-card-image"
+                  />
+                  <div class="main-feature-card-content">
+                    <h3 class="main-feature-card-title">
+                      Personal Finance Dashboard
+                    </h3>
+
+                    <p class="main-feature-card-description">
+                      ดูภาพรวมรายรับ รายจ่าย ยอดคงเหลือ และเป้าหมายในหน้าจอเดียว
+                    </p>
+
+                    <span class="main-feature-card-badge">New Feature</span>
+
+                    <a href="#" class="main-feature-card-link"
+                      >อ่านเพิ่มเติม</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="main-feature-card">
+                  <img
+                    src="./assets/images/main-feature-4.png"
+                    alt=""
+                    class="main-feature-card-image"
+                  />
+                  <div class="main-feature-card-content">
+                    <h3 class="main-feature-card-title">
+                     FinBuddy Chat Assistant
+                    </h3>
+
+                    <p class="main-feature-card-description">
+                      ผู้ช่วยอัจฉริยะที่ตอบคำถามการเงินแบบเรียลไทม์
+                    </p>
+
+                    
+
+                    <a href="#" class="main-feature-card-link"
+                      >อ่านเพิ่มเติม</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="main-feature-card">
+                  <img
+                    src="./assets/images/main-feature-5.png"
+                    alt=""
+                    class="main-feature-card-image"
+                  />
+                  <div class="main-feature-card-content">
+                    <h3 class="main-feature-card-title">
+                      Smart Reminders & Nudges
+                    </h3>
+
+                    <p class="main-feature-card-description">
+                      
+                      แจ้งเตือนแบบเพื่อน เตือนใช้เงิน เตือนออม โดยไม่ทำให้รู้สึกผิด
+                    </p>
+
+                    
+
+                    <a href="#" class="main-feature-card-link"
+                      >อ่านเพิ่มเติม</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center align-items-center">
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#mainFeatureCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#mainFeatureCarousel"
+                  data-bs-slide-to="1"
+                  class="md:d-none"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#mainFeatureCarousel"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#mainFeatureCarousel"
+                  data-bs-slide-to="3"
+                  class="md:d-none"
+                  aria-label="Slide 4"
+                ></button>
+                <buttonบันทึกรายจ่ายง่ายได้ไม่กี่วินาที
+                  type="button"
+                  data-bs-target="#mainFeatureCarousel"
+                  data-bs-slide-to="4"
+                  class="md:d-none"
+                  aria-label="Slide 5"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="packages" class="package-section">
+        <div class="container text-center">
+          <h2>แพ็คเกจไหนที่เหมาะกับคุณ</h2>
+
+          <p
+            class="package-section-scroll-hint d-flex md:d-none justify-content-center align-items-center"
+          >
+            <img
+              src="./assets/images/swipe-hand.png"
+              alt=""
+              class="package-section-hand-icon"
+            />
+            กดและเลื่อนเพื่อดูข้อมูลภายในตาราง
+          </p>
+
+          <div
+            class="table-responsive package-table-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="ตารางเปรียบเทียบแพ็กเกจ"
+          >
+            <div class="table-card package-table-container">
+              <table class="table table-bordered package-table">
+                <thead>
+                  <tr>
+                    <th scope="col">ฟีเจอร์ / แพ็คเกจ</th>
+                    <th scope="col">Free (พื้นฐาน)</th>
+                    <th scope="col">Plus (พรีเมียมเริ่มต้น)</th>
+                    <th scope="col">Pro (ครบครันสำหรับมือโปร)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="package-table-price">
+                    <th scope="row">ราคา (ต่อเดือน)</th>
+                    <td>ฟรี</td>
+                    <td>149 บาท/เดือน</td>
+                    <td>299 บาท/เดือน</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Smart Expense Tracker</th>
+                    <td>ใช้ได้เต็มที่</td>
+                    <td>ใช้ได้เต็มที่</td>
+                    <td>ใช้ได้เต็มที่</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Goal-Based Saving</th>
+                    <td>-</td>
+                    <td>ไม่จำกัดจำนวนเป้าหมาย</td>
+                    <td>ไม่จำกัด + วิเคราะห์เชิงลึก</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Personal Finance Dashboard</th>
+                    <td>ฟีเจอร์พื้นฐาน</td>
+                    <td>ฟีเจอร์เต็มรูปแบบ</td>
+                    <td>ฟีเจอร์เต็มรูปแบบ + รายงานเชิงลึกรายเดือน</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">FinBuddy Chat Assistant</th>
+                    <td>-</td>
+                    <td>ใช้ได้ไม่จำกัด</td>
+                    <td>ใช้ได้ไม่จำกัด + การตอบแบบเร่งด่วน</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Smart Reminders &amp; Nudges</th>
+                    <td>-</td>
+                    <td>แจ้งเตือนและปรับแต่งได้</td>
+                    <td>
+                      แจ้งเตือนและปรับแต่งได้ +
+                      วิเคราะห์พฤติกรรมพร้อมแจ้งเตือนอัตโนมัติ
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-to-use" class="how-to-use-section">
+        <div class="container text-center">
+          <h2>วิธีการใช้งาน</h2>
+          <div class="button-wrapper">
+            <button type="button" class="btn btn-primary">สมัครใช้งาน</button>
+            <button type="button" class="btn btn-outline-secondary">
+              ตั้งเป้าหมายการเงิน
+            </button>
+          </div>
+
+          <div id="howToUseCarousel" class="carousel slide how-to-use-carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="how-to-use-card">
+                  <span class="how-to-use-card-badge" aria-hidden="true"
+                    >1</span
+                  >
+                  <img
+                    src="./assets/images/how-to-1.png"
+                    alt=""
+                    class="how-to-use-card-image"
+                  />
+                  <div class="how-to-use-card-content">
+                    <h3 class="how-to-use-card-title">ขั้นตอนที่ 1/5</h3>
+
+                    <p class="how-to-use-card-description">
+                      กรอกเบอร์โทรศัพท์ หรืออีเมล
+                      เพื่อสร้างบัญชีผู้ใช้อย่างปลอดภัย
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="how-to-use-card">
+                  <span class="how-to-use-card-badge" aria-hidden="true"
+                    >2</span
+                  >
+                  <img
+                    src="./assets/images/how-to-2.png"
+                    alt=""
+                    class="how-to-use-card-image"
+                  />
+                  <div class="how-to-use-card-content">
+                    <h3 class="how-to-use-card-title">ขั้นตอนที่ 2/5</h3>
+
+                    <p class="how-to-use-card-description">
+                      ตั้งรหัสผ่าน / ยืนยัน OTP ยืนยันตัวตนง่าย ๆ
+                      ภายในไม่กี่วินาที
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="how-to-use-card">
+                  <span class="how-to-use-card-badge" aria-hidden="true"
+                    >3</span
+                  >
+                  <img
+                    src="./assets/images/how-to-3.png"
+                    alt=""
+                    class="how-to-use-card-image"
+                  />
+                  <div class="how-to-use-card-content">
+                    <h3 class="how-to-use-card-title">ขั้นตอนที่ 3/5</h3>
+
+                    <p class="how-to-use-card-description">
+                      เลือกเป้าหมายทางการเงินเบื้องต้น เช่น เก็บเงินเที่ยว /
+                      จ่ายหนี้ / เกษียณไว
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="how-to-use-card">
+                  <span class="how-to-use-card-badge" aria-hidden="true"
+                    >4</span
+                  >
+                  <img
+                    src="./assets/images/how-to-4.png"
+                    alt=""
+                    class="how-to-use-card-image"
+                  />
+                  <div class="how-to-use-card-content">
+                    <h3 class="how-to-use-card-title">ขั้นตอนที่ 4/5</h3>
+
+                    <p class="how-to-use-card-description">
+                      กรอกข้อมูลพื้นฐาน (ไม่บังคับ) รายได้คร่าว ๆ / รายจ่ายหลัก
+                      เพื่อให้คำแนะนำแม่นยำขึ้น
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="how-to-use-card">
+                  <span class="how-to-use-card-badge" aria-hidden="true"
+                    >5</span
+                  >
+                  <img
+                    src="./assets/images/how-to-5.png"
+                    alt=""
+                    class="how-to-use-card-image"
+                  />
+                  <div class="how-to-use-card-content">
+                    <h3 class="how-to-use-card-title">ขั้นตอนที่ 5/5</h3>
+
+                    <p class="how-to-use-card-description">
+                      เริ่มใช้งานได้ทันที! พร้อมมี FinBuddy
+                      คอยช่วยวางแผนในทุกวัน
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="d-flex justify-content-center align-items-center">
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#howToUseCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#howToUseCarousel"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#howToUseCarousel"
+                  data-bs-slide-to="2"
+                  class="md:d-none"
+                  aria-label="Slide 3"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#howToUseCarousel"
+                  data-bs-slide-to="3"
+                  class="md:d-none"
+                  aria-label="Slide 4"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#howToUseCarousel"
+                  data-bs-slide-to="4"
+                  class="md:d-none"
+                  aria-label="Slide 5"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq-section">
+        <div class="container text-center">
+          <h2>คำถามที่พบบ่อย</h2>
+          <div class="accordion accordion-gap faq-accordion">
+            <details class="accordion-item faq-accordion-item">
+              <summary class="accordion-header">
+                FinBuddy คือแอปอะไร?
+                <i
+                  class="bi bi-plus-lg faq-accordion-icon"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="accordion-body">
+                <p>
+                  FinBuddy คือแอปช่วยวางแผนการเงินแบบเป็นมิตร ใช้งานง่าย
+                  ช่วยให้คุณจดรายจ่าย ตั้งเป้าหมายการออม
+                  และติดตามพฤติกรรมการเงินได้แบบไม่เครียด
+                </p>
+              </div>
+            </details>
+            <details class="accordion-item faq-accordion-item">
+              <summary class="accordion-header">
+                ใช้ FinBuddy ต้องเสียเงินไหม?
+                <i
+                  class="bi bi-plus-lg faq-accordion-icon"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="accordion-body">
+                <p>
+                  สามารถใช้งานเวอร์ชันพื้นฐานได้ฟรี! หากต้องการฟีเจอร์เพิ่มเติม
+                  เช่น ตั้งเป้าหมายหลายเป้าพร้อมกัน หรือรายงานเชิงลึก
+                  ก็สามารถอัปเกรดเป็นแพ็กเกจ <strong>Plus</strong> หรือ
+                  <strong>Pro</strong> ได้
+                </p>
+              </div>
+            </details>
+            <details class="accordion-item faq-accordion-item">
+              <summary class="accordion-header">
+                ข้อมูลส่วนตัวของฉันปลอดภัยแค่ไหน?
+                <i
+                  class="bi bi-plus-lg faq-accordion-icon"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="accordion-body">
+                <p>
+                  FinBuddy ให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้
+                  ข้อมูลของคุณถูกเข้ารหัสและเก็บรักษาอย่างปลอดภัยตามมาตรฐานสากล
+                </p>
+              </div>
+            </details>
+            <details class="accordion-item faq-accordion-item">
+              <summary class="accordion-header">
+                FinBuddy เหมาะกับใคร?
+                <i
+                  class="bi bi-plus-lg faq-accordion-icon"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="accordion-body">
+                <p>
+                  เหมาะกับทุกคนที่อยากจัดการการเงินส่วนตัว ไม่ว่าจะเป็นนักเรียน
+                  พนักงานประจำ ฟรีแลนซ์
+                  หรือคนที่อยากเริ่มต้นวางแผนอนาคตทางการเงินอย่างจริงจัง
+                </p>
+              </div>
+            </details>
+            <details class="accordion-item faq-accordion-item">
+              <summary class="accordion-header">
+                ลืมรหัสผ่าน ต้องทำอย่างไร?
+                <i
+                  class="bi bi-plus-lg faq-accordion-icon"
+                  aria-hidden="true"
+                ></i>
+              </summary>
+              <div class="accordion-body">
+                <p>
+                  กด “ลืมรหัสผ่าน” ที่หน้าล็อกอิน
+                  จากนั้นระบบจะส่งลิงก์รีเซ็ตรหัสผ่านไปยังอีเมลหรือเบอร์โทรของคุณ
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <dialog
+        id="downloadDialog"
+        class="dialog download-dialog"
+        aria-labelledby="downloadDialogTitle"
+      >
+        <button
+          type="button"
+          class="download-dialog-close"
+          data-bs-dismiss="dialog"
+          aria-label="ปิด"
+        >
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+        <div class="download-dialog-text">
+          <h2 id="downloadDialogTitle">
+            สแกน QR เพื่อดาวน์โหลด<br />และเริ่มต้นใช้งาน FinBuddy
+          </h2>
+        </div>
+
+        <div class="download-dialog-qr">
+          <img
+            src="./assets/images/qr-download.png"
+            alt="QR code ดาวน์โหลดแอป FinBuddy"
+          />
+        </div>
+      </dialog>
+    </main>
+
+    <footer id="footer">
+      <div class="footer-wrapper">
+        <div class="footer-menu">
+          <div class="container footer-menu-inner">
+            <button type="button" class="left">
+              เมนูเพิ่มเติม
+              <i class="bi bi-plus icon-plus" aria-hidden="true"></i>
+            </button>
+            <nav class="right" aria-label="ลิงก์ท้ายเว็บ">
+              <ul>
+                <li><a href="#">เกี่ยวกับเรา</a></li>
+                <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+                <li><a href="#">ข้อกำหนดและเงื่อนไข</a></li>
+              </ul>
+            </nav>
+
+            <nav class="footer-menu-mobile" aria-label="ลิงก์ท้ายเว็บ">
+              <ul>
+                <li><a href="#">การคุ้มครองข้อมูลส่วนบุคคล</a></li>
+                <li><a href="#">คำสงวนสิทธิ์</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div class="footer-slogan">
+          <img
+            src="./assets/images/slogan.png"
+            alt="บริการทุกระดับประทับใจ"
+            class="img-fluid"
+          />
+        </div>
+      </div>
+    </footer>
+
+    <div class="mobile-bar" id="mobileBar">
+      <nav
+        class="mobile-bar-sections"
+        id="mobileSectionsPanel"
+        aria-label="หัวข้อในหน้า"
+        hidden
+      >
+        <div class="mobile-bar-sections-header">
+          <p class="mobile-bar-sections-title">กรุณาเลือกหัวข้อ</p>
+          <button
+            id="mobileSectionsClose"
+            type="button"
+            class="mobile-bar-sections-close"
+            aria-label="ปิดเมนูหัวข้อ"
+          >
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <ul>
+          <li>
+            <a href="#product-highlight"
+              ><i class="bi bi-star-fill" aria-hidden="true"></i>จุดเด่น</a
+            >
+          </li>
+          <li>
+            <a href="#main-features"
+              ><i class="bi bi-calculator-fill" aria-hidden="true"></i
+              >ฟีเจอร์หลัก</a
+            >
+          </li>
+          <li>
+            <a href="#packages"
+              ><i class="bi bi-pencil-square" aria-hidden="true"></i
+              >แนะนำแพ็คเกจ</a
+            >
+          </li>
+          <li>
+            <a href="#how-to-use"
+              ><i class="bi bi-card-list" aria-hidden="true"></i
+              >วิธีการใช้งาน</a
+            >
+          </li>
+          <li>
+            <a href="#faq"
+              ><i class="bi bi-chat-square-text-fill" aria-hidden="true"></i
+              >คำถามที่พบบ่อย</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mobile-bar-contact-list" id="mobileContactPanel" hidden>
+        <ul>
+          <li>
+            <a href="#" class="mobile-bar-contact-item">
+              <span class="mobile-bar-contact-label"
+                >แชทกับเจ้าหน้าที่ผ่าน LINE</span
+              >
+              <span class="mobile-bar-contact-icon" aria-hidden="true">
+                <i class="bi bi-line"></i>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="mobile-bar-contact-item">
+              <span class="mobile-bar-contact-label"
+                >โทรสอบถามเจ้าหน้าที่</span
+              >
+              <span class="mobile-bar-contact-icon" aria-hidden="true">
+                <i class="bi bi-telephone-fill"></i>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <button
+        id="mobileSectionsToggle"
+        type="button"
+        class="mobile-bar-button-circle mobile-bar-button-circle-green-soft mobile-bar-menu"
+        aria-label="เลือกหัวข้อ"
+        aria-expanded="false"
+        aria-controls="mobileSectionsPanel"
+      >
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+      <span class="mobile-bar-divider" aria-hidden="true"></span>
+      <button type="button" class="btn btn-primary btn-download">
+        ดาวน์โหลด FinBuddy
+      </button>
+      <button
+        id="mobileContactToggle"
+        type="button"
+        class="mobile-bar-button-circle mobile-bar-button-circle-green mobile-bar-contact"
+        aria-label="ติดต่อเจ้าหน้าที่"
+        aria-expanded="false"
+        aria-controls="mobileContactPanel"
+      >
+        <i class="bi bi-line mobile-bar-icon-open" aria-hidden="true"></i>
+        <i class="bi bi-x-lg mobile-bar-icon-close" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

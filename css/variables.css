@@ -1,0 +1,60 @@
+:root {
+  /* Primary */
+  --color-primary: #00a94f;
+
+  /* Background */
+  --color-bg-green-light: #6aba55;
+  --color-bg-green: #33ba72;
+  --color-bg-green-dark: #008661;
+  --color-bg-green-soft: #e5f6ed;
+  --color-bg-green-soft-light: #f0faf7;
+  --color-bg-teal: #0a6a60;
+  --color-bg-teal-dark: #345c61;
+  --color-bg-white: #ffffff;
+  --color-bg-gray: #dddddd;
+  --color-bg-gray-light: #f7f7f7;
+
+  /* Background Gradient */
+  --gradient-dark-green:
+    radial-gradient(
+      106.25% 30.19% at 50% 94.52%,
+      rgba(0, 169, 79, 0.3) 0%,
+      rgba(0, 169, 79, 0) 100%
+    ),
+    linear-gradient(141.8deg, #345c61 31.93%, rgba(45, 85, 89, 0) 90.7%),
+    linear-gradient(0deg, rgba(76, 214, 195, 0.2), rgba(76, 214, 195, 0.2)),
+    linear-gradient(143.49deg, rgba(52, 70, 82, 0) -0.44%, #22343e 86.66%),
+    linear-gradient(313.44deg, #1f313a -1.62%, #465968 100%);
+
+  --gradient-light-gray:
+    linear-gradient(172.34deg, #ffffff -124.35%, #f7f7f7 95.75%),
+    linear-gradient(0deg, #ffffff, #ffffff);
+
+  /* Text */
+  --color-text-heading: #111111;
+  --color-text-primary: #333333;
+  --color-text-secondary: #666666;
+  --color-text-white: #ffffff;
+  --color-text-green: #33ba72;
+
+  /* Border */
+  --color-border-gray-dark: #999999;
+  --color-border-gray: #dddddd;
+  --color-border-gray-light: #e8e8e8;
+  --color-border-green: #33ba72;
+
+  /* Font Size */
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-md: 18px;
+  --font-size-lg: 20px;
+  --font-size-xl: 26px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 42px;
+
+  /* Font Weight */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
