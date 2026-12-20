@@ -27,7 +27,7 @@ A responsive landing page for **FinBuddy**, implemented from the provided Figma 
 ## Project Structure
 
 ```text
-k-bank-frontend-assignment/
+kbank-frontend-assignment/
 ├── assets/
 │   ├── icons/
 │   └── images/
@@ -46,13 +46,13 @@ To run this project locally:
 1. Clone the repository.
 
    ```bash
-   git clone https://github.com/thanaporn-dev/k-bank-frontend-assignment.git
+   git clone https://github.com/thanaporn-dev/kbank-frontend-assignment.git
    ```
 
 2. Navigate to the project directory.
 
    ```bash
-   cd k-bank-frontend-assignment
+   cd kbank-frontend-assignment
    ```
 
 3. Open `index.html` in your browser.
